@@ -46,8 +46,8 @@ MCP23017 16-Bit I/O Expander with Serial Interface
 
 </div>
 
-#### [MCP23017](#100) (uint8\_t address, TwoWire \&bus=Wire)
-#### void [init](INIT)()
+#### [MCP23017](#mcp23017) (uint8\_t address, TwoWire \&bus=Wire)
+#### void [init](#init)()
 #### void [begin](#BEGIN)(uint8\_t pullup\_a=0x00, uint8\_t pullup\_b=0x00)
 #### void [portMode](#400)(MCP23017\_PORT port, uint8\_t modes, uint8\_t pullups=0xff, uint8\_t inverteds=0x00)
 #### void [pinMode](#500)(uint8\_t pin, uint8\_t mode, bool inverted=false)
@@ -70,7 +70,7 @@ MCP23017 16-Bit I/O Expander with Serial Interface
 
 ## Constructor & Destructor Documentation
 
-## <span class="permalink">[◆ ](#TOC)</span>MCP23017()
+## <span class="permalink">[mcp23017](#TOC)</span>MCP23017()
 
 <div class="memitem">
 
