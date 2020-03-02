@@ -745,7 +745,3 @@ Writes values to a register pair.
 </div>
 
 -----
-
-<span class="small">Generated on Mon Mar 2 2020 01:47:29 for MCP23017 by
-  [![doxygen](doxygen.png)](http://www.doxygen.org/index.html)
-1.8.13</span>
