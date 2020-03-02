@@ -9,10 +9,10 @@
 <tbody>
 <tr class="odd">
 <td><div id="projectname">
-MCP23017
+
 </div>
 <div id="projectbrief">
-16-BitI/OExpanderwithSerialInterface
+MCP23017 16-Bit I/O Expander with Serial Interface
 </div></td>
 </tr>
 </tbody>
@@ -36,13 +36,6 @@ MCP23017
 
 <div class="header">
 
-
-<div class="title">
-
-MCP23017 Class Reference
-
-</div>
-
 </div>
 
 </div>
@@ -53,66 +46,53 @@ MCP23017 Class Reference
 
 </div>
 
-[MCP23017](a4215390767e2d26f7c94583e9d9f05f3) (uint8\_t address, TwoWire \&bus=Wire)
+[MCP23017](100) (uint8\_t address, TwoWire \&bus=Wire)
 
-<span id="ad4c300620b841f0ab9b3f7e11b88314c"></span> void [init](ad4c300620b841f0ab9b3f7e11b88314c) ()
+void [init](200)()
 
-void [begin](aa201e9a0354e951670e297bb08c1fd79) (uint8\_t pullup\_a=0x00, uint8\_t pullup\_b=0x00)
+void [begin](300)(uint8\_t pullup\_a=0x00, uint8\_t pullup\_b=0x00)
 
-void [portMode](a3da348d5702bb69c3e79f8fc67331f58)
-(MCP23017\_PORT port, uint8\_t modes, uint8\_t pullups=0xff, uint8\_t inverteds=0x00)
+void [portMode](400)(MCP23017\_PORT port, uint8\_t modes, uint8\_t pullups=0xff, uint8\_t inverteds=0x00)
 
-void [pinMode](a42e5f4aafc0e7378a74b54d95285fa05) (uint8\_t pin, uint8\_t mode, bool inverted=false)
+void [pinMode](500)(uint8\_t pin, uint8\_t mode, bool inverted=false)
 
-void [digitalWrite](a148aa7b0464c6bee4d50ab591636605b) (uint8\_t pin, uint8\_t state)
+void [digitalWrite](600)(uint8\_t pin, uint8\_t state)
 
-uint8\_t [digitalRead](a47eb64469c2dc6d1b9e0ba7637f0bebd) (uint8\_t pin)
+uint8\_t [digitalRead](700)(uint8\_t pin)
 
-void [writePort](ac6a375edfb48825d717fc578673125a4)
-(MCP23017\_PORT port, uint8\_t values)
+void [writePort](800)(MCP23017\_PORT port, uint8\_t values)
 
-void [write](a8f1b4232f8295f980f8326a5aa77b65b) (uint16\_t values)
+void [write](900)(uint16\_t values)
 
-uint8\_t [readPort](a9defbd5c7ae971480f2a8b78b4f74586)
-(MCP23017\_PORT port)
+uint8\_t [readPort](1000)(MCP23017\_PORT port)
 
-uint16\_t [read](ad9b2aa218f2eaf8e6499433bb3d6434b) ()
+uint16\_t [read](1100)()
 
-void [writeRegister](a86b595178de91cfb43ac982841497adf)
-(MCP23017\_REGISTER reg, uint8\_t value)
+void [writeRegister](1200)(MCP23017\_REGISTER reg, uint8\_t value)
 
-void [writeRegister](a8b4d40141dd9646f80f35f302283a354)
-(MCP23017\_REGISTER reg, uint8\_t portA, uint8\_t portB)
+void [writeRegister](1300)(MCP23017\_REGISTER reg, uint8\_t portA, uint8\_t portB)
 
-uint8\_t 
+uint8\_t [readRegister](1400)(MCP23017\_REGISTER reg)
 
-[readRegister](a6df25b3bd2488aeacd972f5afc5bf2b5)
-(MCP23017\_REGISTER reg)
+void [readRegister](1500)(MCP23017\_REGISTER reg, uint8\_t \&portA, uint8\_t \&portB)
 
-void [readRegister](ab6a8df6d72dd496d857ebce4ec2fe541)
-(MCP23017\_REGISTER reg, uint8\_t \&portA, uint8\_t \&portB)
+void [interruptMode](1600)(MCP23017\_INTMODE intMode)
 
-void [interruptMode](a70f416b065a40b31f0a132fd8311d482)
-(MCP23017\_INTMODE intMode)
+void [interrupt](1700)(MCP23017\_PORT port, uint8\_t mode)
 
-void [interrupt](adb0e51e254e2af89455a155f313e8ce8)
-(MCP23017\_PORT port, uint8\_t mode)
+void [disableInterrupt](1800)(MCP23017\_PORT port)
 
-void [disableInterrupt](af8b8a5ee7578effe78be5cfc4c31319b)
-(MCP23017\_PORT port)
+void [interruptedBy](1900)(uint8\_t \&portA, uint8\_t \&portB)
 
-void [interruptedBy](a821758bb3e5197e817ad43b61c898a92) (uint8\_t \&portA, uint8\_t \&portB)
+void [clearInterrupts](2000)()
 
-void [clearInterrupts](a47e31859ed3fdd709d60dee11239042f)()
-
-void [clearInterrupts](aed02c9fef408d86f1369254e17cd6c2b)
-(uint8\_t \&portA, uint8\_t \&portB)
+void [clearInterrupts](2100)(uint8\_t \&portA, uint8\_t \&portB)
 
 ## Constructor & Destructor Documentation
 
 <span id="a4215390767e2d26f7c94583e9d9f05f3"></span>
 
-## <span class="permalink">[◆ ](#a4215390767e2d26f7c94583e9d9f05f3)</span>MCP23017()
+## <span class="permalink">[◆ ](#100)</span>MCP23017()
 
 <div class="memitem">
 
@@ -147,7 +127,7 @@ address.
 
 <span id="aa201e9a0354e951670e297bb08c1fd79"></span>
 
-## <span class="permalink">[◆ ](#aa201e9a0354e951670e297bb08c1fd79)</span>begin()
+## <span class="permalink">[◆ ](#aa201e9a0354e951670e297bb08c1fd79)</span>begin()
 
 <div class="memitem">
 
@@ -168,7 +148,7 @@ Initializes the chip with the default configuration. Enables Byte mode
 pins by default. This will only be effective for input pins.
 
   - Note  
-    \<See "3.2.1 Byte mode and Sequential mode".\>
+    See"3.2.1 Byte mode and Sequential mode".See
 
 <!-- end list -->
 
@@ -186,24 +166,16 @@ pins by default. This will only be effective for input pins.
 
 <span id="a47e31859ed3fdd709d60dee11239042f"></span>
 
-## <span class="permalink">[◆ ](#a47e31859ed3fdd709d60dee11239042f)</span>clearInterrupts() <span class="overload">\[1/2\]</span>
+## <span class="permalink">[◆ ](#a47e31859ed3fdd709d60dee11239042f)</span>clearInterrupts() <span class="overload">\[1/2\]</span>
 
 <div class="memitem">
-
-<div class="memproto">
-
-|                                |   |  |   |  |
-| ------------------------------ | - |  | - |  |
-| void MCP23017::clearInterrupts | ( |  | ) |  |
-
-</div>
 
 <div class="memdoc">
 
 Clears interrupts on both ports.
 
   - Note  
-    \<See "3.5.9 INTERRUPT CAPTURED REGISTER".\>
+    See"3.5.9 INTERRUPT CAPTURED REGISTER".See
 
 </div>
 
@@ -211,7 +183,7 @@ Clears interrupts on both ports.
 
 <span id="aed02c9fef408d86f1369254e17cd6c2b"></span>
 
-## <span class="permalink">[◆ ](#aed02c9fef408d86f1369254e17cd6c2b)</span>clearInterrupts() <span class="overload">\[2/2\]</span>
+## <span class="permalink">[◆ ](#aed02c9fef408d86f1369254e17cd6c2b)</span>clearInterrupts() <span class="overload">\[2/2\]</span>
 
 <div class="memitem">
 
@@ -231,7 +203,7 @@ Clear interrupts on both ports. Returns port values at the time the
 interrupt occured.
 
   - Note  
-    \<See "3.5.9 INTERRUPT CAPTURED REGISTER".\>
+    See"3.5.9 INTERRUPT CAPTURED REGISTER".See
 
 <!-- end list -->
 
@@ -249,24 +221,16 @@ interrupt occured.
 
 <span id="a47eb64469c2dc6d1b9e0ba7637f0bebd"></span>
 
-## <span class="permalink">[◆ ](#a47eb64469c2dc6d1b9e0ba7637f0bebd)</span>digitalRead()
+## <span class="permalink">[◆ ](#a47eb64469c2dc6d1b9e0ba7637f0bebd)</span>digitalRead()
 
 <div class="memitem">
-
-<div class="memproto">
-
-|                                |   |          |       |   |  |
-| ------------------------------ | - | -------- | ----- | - |  |
-| uint8\_t MCP23017::digitalRead | ( | uint8\_t | *pin* | ) |  |
-
-</div>
 
 <div class="memdoc">
 
 Reads a single pin state.
 
   - Note  
-    \<See "3.5.10 Port register \<0x09\>".\>
+    See"3.5.10 Port register \<0x09See".See
 
 <!-- end list -->
 
@@ -284,7 +248,7 @@ Reads a single pin state.
 
 <span id="a148aa7b0464c6bee4d50ab591636605b"></span>
 
-## <span class="permalink">[◆ ](#a148aa7b0464c6bee4d50ab591636605b)</span>digitalWrite()
+## <span class="permalink">[◆ ](#a148aa7b0464c6bee4d50ab591636605b)</span>digitalWrite()
 
 <div class="memitem">
 
@@ -303,7 +267,7 @@ Reads a single pin state.
 Writes a single pin state.
 
   - Note  
-    \<See "3.5.10 Port register \<0x09\>".\>
+    See"3.5.10 Port register \<0x09See".See
 
 <!-- end list -->
 
@@ -321,15 +285,15 @@ Writes a single pin state.
 
 <span id="af8b8a5ee7578effe78be5cfc4c31319b"></span>
 
-## <span class="permalink">[◆ ](#af8b8a5ee7578effe78be5cfc4c31319b)</span>disableInterrupt()
+## <span class="permalink">[◆ ](#af8b8a5ee7578effe78be5cfc4c31319b)</span>disableInterrupt()
 
 <div class="memitem">
 
 <div class="memproto">
 
-|                                 |   |                |        |   |  |
-| ------------------------------- | - | -------------- | ------ | - |  |
-| void MCP23017::disableInterrupt | ( | MCP23017\_PORT | *port* | ) |  |
+|                                 |   |                |        |   |
+| ------------------------------- | - | -------------- | ------ |   |
+| void MCP23017::disableInterrupt | ( | MCP23017\_PORT | *port* | ) |
 
 </div>
 
@@ -338,7 +302,7 @@ Writes a single pin state.
 Disables interrupts for the specified port.
 
   - Note  
-    \<See "3.5.3 INTERRUPT-ON-CHANGE CONTROL REGISTER".\>
+    See"3.5.3 INTERRUPT-ON-CHANGE CONTROL REGISTER".See
 
 <!-- end list -->
 
@@ -355,7 +319,7 @@ Disables interrupts for the specified port.
 
 <span id="adb0e51e254e2af89455a155f313e8ce8"></span>
 
-## <span class="permalink">[◆ ](#adb0e51e254e2af89455a155f313e8ce8)</span>interrupt()
+## <span class="permalink">[◆ ](#adb0e51e254e2af89455a155f313e8ce8)</span>interrupt()
 
 <div class="memitem">
 
@@ -374,7 +338,7 @@ Disables interrupts for the specified port.
 Configures interrupt registers using an Arduino-like API-mode .
 
   - Note  
-    \<See "3.5.3 INTERRUPT-ON-CHANGE CONTROL REGISTER".\>
+    See"3.5.3 INTERRUPT-ON-CHANGE CONTROL REGISTER".See
 
 <!-- end list -->
 
@@ -392,7 +356,7 @@ Configures interrupt registers using an Arduino-like API-mode .
 
 <span id="a821758bb3e5197e817ad43b61c898a92"></span>
 
-## <span class="permalink">[◆ ](#a821758bb3e5197e817ad43b61c898a92)</span>interruptedBy()
+## <span class="permalink">[◆ ](#a821758bb3e5197e817ad43b61c898a92)</span>interruptedBy()
 
 <div class="memitem">
 
@@ -411,7 +375,7 @@ Configures interrupt registers using an Arduino-like API-mode .
 Reads which pin caused the interrupt.
 
   - Note  
-    \<See "3.5.9 GPINTEN: INTERRUPT CAPTURED REGISTER".\>
+    See"3.5.9 GPINTEN: INTERRUPT CAPTURED REGISTER".See
 
 <!-- end list -->
 
@@ -429,15 +393,15 @@ Reads which pin caused the interrupt.
 
 <span id="a70f416b065a40b31f0a132fd8311d482"></span>
 
-## <span class="permalink">[◆ ](#a70f416b065a40b31f0a132fd8311d482)</span>interruptMode()
+## <span class="permalink">[◆ ](#a70f416b065a40b31f0a132fd8311d482)</span>interruptMode()
 
 <div class="memitem">
 
 <div class="memproto">
 
-|                              |   |                   |           |   |  |
-| ---------------------------- | - | ----------------- | --------- | - |  |
-| void MCP23017::interruptMode | ( | MCP23017\_INTMODE | *intMode* | ) |  |
+|                              |   |                   |           |   |
+| ---------------------------- | - | ----------------- | --------- |   |
+| void MCP23017::interruptMode | ( | MCP23017\_INTMODE | *intMode* | ) |
 
 </div>
 
@@ -449,7 +413,7 @@ pin to active. If intMode is OR, interrupt pins are OR'ed so an
 interrupt on one of the port will cause both pints to active.
 
   - Note  
-    \<See "3.5.6 I/O EXPANDER CONFIGURATION REGISTER \<0x05\>".\>
+    See"3.5.6 I/O EXPANDER CONFIGURATION REGISTER \<0x05\>".See
 
 <!-- end list -->
 
@@ -466,7 +430,7 @@ interrupt on one of the port will cause both pints to active.
 
 <span id="a42e5f4aafc0e7378a74b54d95285fa05"></span>
 
-## <span class="permalink">[◆ ](#a42e5f4aafc0e7378a74b54d95285fa05)</span>pinMode()
+## <span class="permalink">[◆ ](#a42e5f4aafc0e7378a74b54d95285fa05)</span>pinMode()
 
 <div class="memitem">
 
@@ -487,9 +451,9 @@ Sets a single pins' direction. When the pin is an input pin a pullup
 and/or an inverted option can be specified.
 
   - Note  
-    \<See "3.5.1 I/O IODIR I/O DIRECTION REGISTER \<0x00\>", "3.5.2 I
+    See"3.5.1 I/O IODIR I/O DIRECTION REGISTER \<0x00\>", "3.5.2 I
     NPUT POLARITY REGISTER \<0x01\>", "3.5.7 PULL-UP RESISTOR
-    CONFIGURATION REGISTER \<0x06\>"\>
+    CONFIGURATION REGISTER \<0x06\>"See
 
 <!-- end list -->
 
@@ -507,7 +471,7 @@ and/or an inverted option can be specified.
 
 <span id="a3da348d5702bb69c3e79f8fc67331f58"></span>
 
-## <span class="permalink">[◆ ](#a3da348d5702bb69c3e79f8fc67331f58)</span>portMode()
+## <span class="permalink">[◆ ](#a3da348d5702bb69c3e79f8fc67331f58)</span>portMode()
 
 <div class="memitem">
 
@@ -528,9 +492,9 @@ and/or an inverted option can be specified.
 Controls the pins direction on a whole port at once.
 
   - Note  
-    \<See "3.5.1 I/O IODIR I/O DIRECTION REGISTER \<0x00\>", "3.5.2 I
+    See"3.5.1 I/O IODIR I/O DIRECTION REGISTER \<0x00\>", "3.5.2 I
     NPUT POLARITY REGISTER \<0x01\>", "3.5.7 PULL-UP RESISTOR
-    CONFIGURATION REGISTER \<0x06\>"\>
+    CONFIGURATION REGISTER \<0x06\>"See
 
 <!-- end list -->
 
@@ -550,24 +514,16 @@ Controls the pins direction on a whole port at once.
 
 <span id="ad9b2aa218f2eaf8e6499433bb3d6434b"></span>
 
-## <span class="permalink">[◆ ](#ad9b2aa218f2eaf8e6499433bb3d6434b)</span>read()
+## <span class="permalink">[◆ ](#ad9b2aa218f2eaf8e6499433bb3d6434b)</span>read()
 
 <div class="memitem">
-
-<div class="memproto">
-
-|                          |   |  |   |  |
-| ------------------------ | - |  | - |  |
-| uint16\_t MCP23017::read | ( |  | ) |  |
-
-</div>
 
 <div class="memdoc">
 
 Reads pins state for both ports.
 
   - Note  
-    \<See "3.5.10 Port register \<0x09\>".\>
+    See"3.5.10 Port register \<0x09See".See
 
 <!-- end list -->
 
@@ -584,15 +540,15 @@ Reads pins state for both ports.
 
 <span id="a9defbd5c7ae971480f2a8b78b4f74586"></span>
 
-## <span class="permalink">[◆ ](#a9defbd5c7ae971480f2a8b78b4f74586)</span>readPort()
+## <span class="permalink">[◆ ](#a9defbd5c7ae971480f2a8b78b4f74586)</span>readPort()
 
 <div class="memitem">
 
 <div class="memproto">
 
-|                             |   |                |        |   |  |
-| --------------------------- | - | -------------- | ------ | - |  |
-| uint8\_t MCP23017::readPort | ( | MCP23017\_PORT | *port* | ) |  |
+|                             |   |                |        |   |
+| --------------------------- | - | -------------- | ------ | - |
+| uint8\_t MCP23017::readPort | ( | MCP23017\_PORT | *port* | ) |
 
 </div>
 
@@ -601,7 +557,7 @@ Reads pins state for both ports.
 Reads pins state for a whole port.
 
   - Note  
-    \<See "3.5.10 Port register \<0x09\>".\>
+    See"3.5.10 Port register \<0x09\>".See
 
 <!-- end list -->
 
@@ -619,7 +575,7 @@ Reads pins state for a whole port.
 
 <span id="a6df25b3bd2488aeacd972f5afc5bf2b5"></span>
 
-## <span class="permalink">[◆ ](#a6df25b3bd2488aeacd972f5afc5bf2b5)</span>readRegister() <span class="overload">\[1/2\]</span>
+## <span class="permalink">[◆ ](#a6df25b3bd2488aeacd972f5afc5bf2b5)</span>readRegister() <span class="overload">\[1/2\]</span>
 
 <div class="memitem">
 
@@ -648,7 +604,7 @@ Reads a single registers value.
 
 <span id="ab6a8df6d72dd496d857ebce4ec2fe541"></span>
 
-## <span class="permalink">[◆ ](#ab6a8df6d72dd496d857ebce4ec2fe541)</span>readRegister() <span class="overload">\[2/2\]</span>
+## <span class="permalink">[◆ ](#ab6a8df6d72dd496d857ebce4ec2fe541)</span>readRegister() <span class="overload">\[2/2\]</span>
 
 <div class="memitem">
 
@@ -690,7 +646,7 @@ Reads the values from a register pair.
 
 <span id="a8f1b4232f8295f980f8326a5aa77b65b"></span>
 
-## <span class="permalink">[◆ ](#a8f1b4232f8295f980f8326a5aa77b65b)</span>write()
+## <span class="permalink">[◆ ](#a8f1b4232f8295f980f8326a5aa77b65b)</span>write()
 
 <div class="memitem">
 
@@ -707,7 +663,7 @@ Reads the values from a register pair.
 Writes pins state to both ports.
 
   - Note  
-    \<See "3.5.10 Port register \<0x09\>".\>
+    See"3.5.10 Port register \<0x09\>".See
 
 <!-- end list -->
 
@@ -724,7 +680,7 @@ Writes pins state to both ports.
 
 <span id="ac6a375edfb48825d717fc578673125a4"></span>
 
-## <span class="permalink">[◆ ](#ac6a375edfb48825d717fc578673125a4)</span>writePort()
+## <span class="permalink">[◆ ](#ac6a375edfb48825d717fc578673125a4)</span>writePort()
 
 <div class="memitem">
 
@@ -743,7 +699,7 @@ Writes pins state to both ports.
 Writes pins state to a whole port.
 
   - Note  
-    \<See "3.5.10 Port register \<0x09\>".\>
+    See"3.5.10 Port register \<0x09\>".See
 
 <!-- end list -->
 
@@ -761,7 +717,7 @@ Writes pins state to a whole port.
 
 <span id="a8b4d40141dd9646f80f35f302283a354"></span>
 
-## <span class="permalink">[◆ ](#a8b4d40141dd9646f80f35f302283a354)</span>writeRegister()
+## <span class="permalink">[◆ ](#a8b4d40141dd9646f80f35f302283a354)</span>writeRegister()
 
 <div class="memitem">
 
@@ -792,13 +748,6 @@ Writes values to a register pair.
 
 -----
 
-The documentation for this class was generated from the following files:
-
-  - [MCP23017.h](a00005_source.html)
-  - MCP23017.cpp
-
------
-
 <span class="small">Generated on Mon Mar 2 2020 01:47:29 for MCP23017 by
-  [![doxygen](doxygen.png)](http://www.doxygen.org/index.html)
+  [![doxygen](doxygen.png)](http://www.doxygen.org/index.html)
 1.8.13</span>
