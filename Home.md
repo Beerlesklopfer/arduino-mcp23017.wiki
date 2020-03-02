@@ -46,51 +46,49 @@ MCP23017 16-Bit I/O Expander with Serial Interface
 
 </div>
 
-[MCP23017](100) (uint8\_t address, TwoWire \&bus=Wire)
+[MCP23017](#100) (uint8\_t address, TwoWire \&bus=Wire)
 
-void [init](200)()
+void [init](#200)()
 
-void [begin](300)(uint8\_t pullup\_a=0x00, uint8\_t pullup\_b=0x00)
+void [begin](#300)(uint8\_t pullup\_a=0x00, uint8\_t pullup\_b=0x00)
 
-void [portMode](400)(MCP23017\_PORT port, uint8\_t modes, uint8\_t pullups=0xff, uint8\_t inverteds=0x00)
+void [portMode](#400)(MCP23017\_PORT port, uint8\_t modes, uint8\_t pullups=0xff, uint8\_t inverteds=0x00)
 
-void [pinMode](500)(uint8\_t pin, uint8\_t mode, bool inverted=false)
+void [pinMode](#500)(uint8\_t pin, uint8\_t mode, bool inverted=false)
 
-void [digitalWrite](600)(uint8\_t pin, uint8\_t state)
+void [digitalWrite](#600)(uint8\_t pin, uint8\_t state)
 
-uint8\_t [digitalRead](700)(uint8\_t pin)
+uint8\_t [digitalRead](#700)(uint8\_t pin)
 
-void [writePort](800)(MCP23017\_PORT port, uint8\_t values)
+void [writePort](#800)(MCP23017\_PORT port, uint8\_t values)
 
-void [write](900)(uint16\_t values)
+void [write](#900)(uint16\_t values)
 
-uint8\_t [readPort](1000)(MCP23017\_PORT port)
+uint8\_t [readPort](#1000)(MCP23017\_PORT port)
 
-uint16\_t [read](1100)()
+uint16\_t [read](#1100)()
 
-void [writeRegister](1200)(MCP23017\_REGISTER reg, uint8\_t value)
+void [writeRegister](#1200)(MCP23017\_REGISTER reg, uint8\_t value)
 
-void [writeRegister](1300)(MCP23017\_REGISTER reg, uint8\_t portA, uint8\_t portB)
+void [writeRegister](#1300)(MCP23017\_REGISTER reg, uint8\_t portA, uint8\_t portB)
 
-uint8\_t [readRegister](1400)(MCP23017\_REGISTER reg)
+uint8\_t [readRegister](#1400)(MCP23017\_REGISTER reg)
 
-void [readRegister](1500)(MCP23017\_REGISTER reg, uint8\_t \&portA, uint8\_t \&portB)
+void [readRegister](#1500)(MCP23017\_REGISTER reg, uint8\_t \&portA, uint8\_t \&portB)
 
-void [interruptMode](1600)(MCP23017\_INTMODE intMode)
+void [interruptMode](#1600)(MCP23017\_INTMODE intMode)
 
-void [interrupt](1700)(MCP23017\_PORT port, uint8\_t mode)
+void [interrupt](#1700)(MCP23017\_PORT port, uint8\_t mode)
 
-void [disableInterrupt](1800)(MCP23017\_PORT port)
+void [disableInterrupt](#1800)(MCP23017\_PORT port)
 
-void [interruptedBy](1900)(uint8\_t \&portA, uint8\_t \&portB)
+void [interruptedBy](#1900)(uint8\_t \&portA, uint8\_t \&portB)
 
-void [clearInterrupts](2000)()
+void [clearInterrupts](#2000)()
 
-void [clearInterrupts](2100)(uint8\_t \&portA, uint8\_t \&portB)
+void [clearInterrupts](#2100)(uint8\_t \&portA, uint8\_t \&portB)
 
 ## Constructor & Destructor Documentation
-
-<span id="a4215390767e2d26f7c94583e9d9f05f3"></span>
 
 ## <span class="permalink">[◆ ](#100)</span>MCP23017()
 
