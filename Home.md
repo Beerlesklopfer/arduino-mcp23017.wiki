@@ -36,13 +36,6 @@ MCP23017
 
 <div class="header">
 
-<div class="summary">
-
-[Public Member Functions](#pub-methods)
-
-</div>
-
-<div class="headertitle">
 
 <div class="title">
 
@@ -60,67 +53,67 @@ MCP23017 Class Reference
 
 </div>
 
-[MCP23017](a00014.html#a4215390767e2d26f7c94583e9d9f05f3) (uint8\_t
+[MCP23017](a4215390767e2d26f7c94583e9d9f05f3) (uint8\_t
 address, TwoWire \&bus=Wire)
 
-<span id="ad4c300620b841f0ab9b3f7e11b88314c"></span> void [init](a00014.html#ad4c300620b841f0ab9b3f7e11b88314c) ()
+<span id="ad4c300620b841f0ab9b3f7e11b88314c"></span> void [init](ad4c300620b841f0ab9b3f7e11b88314c) ()
 
-void [begin](a00014.html#aa201e9a0354e951670e297bb08c1fd79) (uint8\_t
+void [begin](aa201e9a0354e951670e297bb08c1fd79) (uint8\_t
 pullup\_a=0x00, uint8\_t pullup\_b=0x00)
 
-void [portMode](a00014.html#a3da348d5702bb69c3e79f8fc67331f58)
+void [portMode](a3da348d5702bb69c3e79f8fc67331f58)
 (MCP23017\_PORT port, uint8\_t modes, uint8\_t pullups=0xff, uint8\_t
 inverteds=0x00)
 
-void [pinMode](a00014.html#a42e5f4aafc0e7378a74b54d95285fa05) (uint8\_t pin,
+void [pinMode](a42e5f4aafc0e7378a74b54d95285fa05) (uint8\_t pin,
 uint8\_t mode, bool inverted=false)
 
-void [digitalWrite](a00014.html#a148aa7b0464c6bee4d50ab591636605b) (uint8\_t
+void [digitalWrite](a148aa7b0464c6bee4d50ab591636605b) (uint8\_t
 pin, uint8\_t state)
 
-uint8\_t [digitalRead](a00014.html#a47eb64469c2dc6d1b9e0ba7637f0bebd) (uint8\_t
+uint8\_t [digitalRead](a47eb64469c2dc6d1b9e0ba7637f0bebd) (uint8\_t
 pin)
 
-void [writePort](a00014.html#ac6a375edfb48825d717fc578673125a4)
+void [writePort](ac6a375edfb48825d717fc578673125a4)
 (MCP23017\_PORT port, uint8\_t values)
 
-void [write](a00014.html#a8f1b4232f8295f980f8326a5aa77b65b) (uint16\_t
+void [write](a8f1b4232f8295f980f8326a5aa77b65b) (uint16\_t
 values)
 
-uint8\_t [readPort](a00014.html#a9defbd5c7ae971480f2a8b78b4f74586)
+uint8\_t [readPort](a9defbd5c7ae971480f2a8b78b4f74586)
 (MCP23017\_PORT port)
 
-uint16\_t [read](a00014.html#ad9b2aa218f2eaf8e6499433bb3d6434b) ()
+uint16\_t [read](ad9b2aa218f2eaf8e6499433bb3d6434b) ()
 
-void [writeRegister](a00014.html#a86b595178de91cfb43ac982841497adf)
+void [writeRegister](a86b595178de91cfb43ac982841497adf)
 (MCP23017\_REGISTER reg, uint8\_t value)
 
-void [writeRegister](a00014.html#a8b4d40141dd9646f80f35f302283a354)
+void [writeRegister](a8b4d40141dd9646f80f35f302283a354)
 (MCP23017\_REGISTER reg, uint8\_t portA, uint8\_t portB)
 
 uint8\_t 
 
-[readRegister](a00014.html#a6df25b3bd2488aeacd972f5afc5bf2b5)
+[readRegister](a6df25b3bd2488aeacd972f5afc5bf2b5)
 (MCP23017\_REGISTER reg)
 
-void [readRegister](a00014.html#ab6a8df6d72dd496d857ebce4ec2fe541)
+void [readRegister](ab6a8df6d72dd496d857ebce4ec2fe541)
 (MCP23017\_REGISTER reg, uint8\_t \&portA, uint8\_t \&portB)
 
-void [interruptMode](a00014.html#a70f416b065a40b31f0a132fd8311d482)
+void [interruptMode](a70f416b065a40b31f0a132fd8311d482)
 (MCP23017\_INTMODE intMode)
 
-void [interrupt](a00014.html#adb0e51e254e2af89455a155f313e8ce8)
+void [interrupt](adb0e51e254e2af89455a155f313e8ce8)
 (MCP23017\_PORT port, uint8\_t mode)
 
-void [disableInterrupt](a00014.html#af8b8a5ee7578effe78be5cfc4c31319b)
+void [disableInterrupt](af8b8a5ee7578effe78be5cfc4c31319b)
 (MCP23017\_PORT port)
 
-void [interruptedBy](a00014.html#a821758bb3e5197e817ad43b61c898a92) (uint8\_t
+void [interruptedBy](a821758bb3e5197e817ad43b61c898a92) (uint8\_t
 \&portA, uint8\_t \&portB)
 
-void [clearInterrupts](a00014.html#a47e31859ed3fdd709d60dee11239042f) ()
+void [clearInterrupts](a47e31859ed3fdd709d60dee11239042f) ()
 
-void [clearInterrupts](a00014.html#aed02c9fef408d86f1369254e17cd6c2b)
+void [clearInterrupts](aed02c9fef408d86f1369254e17cd6c2b)
 (uint8\_t \&portA, uint8\_t \&portB)
 
 ## Constructor & Destructor Documentation
