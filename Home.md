@@ -376,7 +376,7 @@ Reads which pin caused the interrupt.
 <div class="memproto">
 
 |                              |   |                   |           |   |
-| ---------------------------- | - | ----------------- | --------- |   |
+| ---------------------------- | - | ----------------- | --------- | - |
 | void MCP23017::interruptMode | ( | MCP23017\_INTMODE | *intMode* | ) |
 
 </div>
