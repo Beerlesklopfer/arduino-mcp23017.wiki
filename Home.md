@@ -46,51 +46,31 @@ MCP23017 16-Bit I/O Expander with Serial Interface
 
 </div>
 
-[MCP23017](#100) (uint8\_t address, TwoWire \&bus=Wire)
-
-void [init](INIT)()
-
-void [begin](#BEGIN)(uint8\_t pullup\_a=0x00, uint8\_t pullup\_b=0x00)
-
-void [portMode](#400)(MCP23017\_PORT port, uint8\_t modes, uint8\_t pullups=0xff, uint8\_t inverteds=0x00)
-
-void [pinMode](#500)(uint8\_t pin, uint8\_t mode, bool inverted=false)
-
-void [digitalWrite](#600)(uint8\_t pin, uint8\_t state)
-
-uint8\_t [digitalRead](#700)(uint8\_t pin)
-
-void [writePort](#800)(MCP23017\_PORT port, uint8\_t values)
-
-void [write](#900)(uint16\_t values)
-
-uint8\_t [readPort](#1000)(MCP23017\_PORT port)
-
-uint16\_t [read](#1100)()
-
-void [writeRegister](#1200)(MCP23017\_REGISTER reg, uint8\_t value)
-
-void [writeRegister](#1300)(MCP23017\_REGISTER reg, uint8\_t portA, uint8\_t portB)
-
-uint8\_t [readRegister](#1400)(MCP23017\_REGISTER reg)
-
-void [readRegister](#1500)(MCP23017\_REGISTER reg, uint8\_t \&portA, uint8\_t \&portB)
-
-void [interruptMode](#1600)(MCP23017\_INTMODE intMode)
-
-void [interrupt](#1700)(MCP23017\_PORT port, uint8\_t mode)
-
-void [disableInterrupt](#1800)(MCP23017\_PORT port)
-
-void [interruptedBy](#1900)(uint8\_t \&portA, uint8\_t \&portB)
-
-void [clearInterrupts](#2000)()
-
-void [clearInterrupts](#2100)(uint8\_t \&portA, uint8\_t \&portB)
+#### [MCP23017](#100) (uint8\_t address, TwoWire \&bus=Wire)
+#### void [init](INIT)()
+#### void [begin](#BEGIN)(uint8\_t pullup\_a=0x00, uint8\_t pullup\_b=0x00)
+#### void [portMode](#400)(MCP23017\_PORT port, uint8\_t modes, uint8\_t pullups=0xff, uint8\_t inverteds=0x00)
+#### void [pinMode](#500)(uint8\_t pin, uint8\_t mode, bool inverted=false)
+#### void [digitalWrite](#600)(uint8\_t pin, uint8\_t state)
+#### uint8\_t [digitalRead](#700)(uint8\_t pin)
+#### void [writePort](#800)(MCP23017\_PORT port, uint8\_t values)
+#### void [write](#900)(uint16\_t values)
+#### uint8\_t [readPort](#1000)(MCP23017\_PORT port)
+#### uint16\_t [read](#1100)()
+#### void [writeRegister](#1200)(MCP23017\_REGISTER reg, uint8\_t value)
+#### void [writeRegister](#1300)(MCP23017\_REGISTER reg, uint8\_t portA, uint8\_t portB)
+#### uint8\_t [readRegister](#1400)(MCP23017\_REGISTER reg)
+#### void [readRegister](#1500)(MCP23017\_REGISTER reg, uint8\_t \&portA, uint8\_t \&portB)
+#### void [interruptMode](#1600)(MCP23017\_INTMODE intMode)
+#### void [interrupt](#1700)(MCP23017\_PORT port, uint8\_t mode)
+#### void [disableInterrupt](#1800)(MCP23017\_PORT port)
+#### void [interruptedBy](#1900)(uint8\_t \&portA, uint8\_t \&portB)
+#### void [clearInterrupts](#2000)()
+#### void [clearInterrupts](#2100)(uint8\_t \&portA, uint8\_t \&portB)
 
 ## Constructor & Destructor Documentation
 
-## <span class="permalink">[◆ ](#100)</span>MCP23017()
+## <span class="permalink">[◆ ](#TOC)</span>MCP23017()
 
 <div class="memitem">
 
@@ -123,7 +103,7 @@ address.
 
 ## Member Function Documentation
 
-## <span class="permalink">[◆ ](#BEGIN)</span>begin()
+## <span class="permalink">[◆ ](#TOC)</span>begin()
 
 <div class="memitem">
 
@@ -162,7 +142,7 @@ pins by default. This will only be effective for input pins.
 
 <span id="a47e31859ed3fdd709d60dee11239042f"></span>
 
-## <span class="permalink">[◆ ](#a47e31859ed3fdd709d60dee11239042f)</span>clearInterrupts() <span class="overload">\[1/2\]</span>
+## <span class="permalink">[◆ ](#TOC)</span>clearInterrupts() <span class="overload">\[1/2\]</span>
 
 <div class="memitem">
 
@@ -179,7 +159,7 @@ Clears interrupts on both ports.
 
 <span id="aed02c9fef408d86f1369254e17cd6c2b"></span>
 
-## <span class="permalink">[◆ ](#aed02c9fef408d86f1369254e17cd6c2b)</span>clearInterrupts() <span class="overload">\[2/2\]</span>
+## <span class="permalink">[◆ ](#TOC)</span>clearInterrupts() <span class="overload">\[2/2\]</span>
 
 <div class="memitem">
 
@@ -217,7 +197,7 @@ interrupt occured.
 
 <span id="a47eb64469c2dc6d1b9e0ba7637f0bebd"></span>
 
-## <span class="permalink">[◆ ](#a47eb64469c2dc6d1b9e0ba7637f0bebd)</span>digitalRead()
+## <span class="permalink">[◆ ](#TOC)</span>digitalRead()
 
 <div class="memitem">
 
@@ -244,7 +224,7 @@ Reads a single pin state.
 
 <span id="a148aa7b0464c6bee4d50ab591636605b"></span>
 
-## <span class="permalink">[◆ ](#a148aa7b0464c6bee4d50ab591636605b)</span>digitalWrite()
+## <span class="permalink">[◆ ](#TOC)</span>digitalWrite()
 
 <div class="memitem">
 
@@ -281,7 +261,7 @@ Writes a single pin state.
 
 <span id="af8b8a5ee7578effe78be5cfc4c31319b"></span>
 
-## <span class="permalink">[◆ ](#af8b8a5ee7578effe78be5cfc4c31319b)</span>disableInterrupt()
+## <span class="permalink">[◆ ](#TOC)</span>disableInterrupt()
 
 <div class="memitem">
 
@@ -315,7 +295,7 @@ Disables interrupts for the specified port.
 
 <span id="adb0e51e254e2af89455a155f313e8ce8"></span>
 
-## <span class="permalink">[◆ ](#adb0e51e254e2af89455a155f313e8ce8)</span>interrupt()
+## <span class="permalink">[◆ ](#TOC)</span>interrupt()
 
 <div class="memitem">
 
@@ -352,7 +332,7 @@ Configures interrupt registers using an Arduino-like API-mode .
 
 <span id="a821758bb3e5197e817ad43b61c898a92"></span>
 
-## <span class="permalink">[◆ ](#a821758bb3e5197e817ad43b61c898a92)</span>interruptedBy()
+## <span class="permalink">[◆ ](#TOC)</span>interruptedBy()
 
 <div class="memitem">
 
@@ -389,7 +369,7 @@ Reads which pin caused the interrupt.
 
 <span id="a70f416b065a40b31f0a132fd8311d482"></span>
 
-## <span class="permalink">[◆ ](#a70f416b065a40b31f0a132fd8311d482)</span>interruptMode()
+## <span class="permalink">[◆ ](#TOC)</span>interruptMode()
 
 <div class="memitem">
 
@@ -426,7 +406,7 @@ interrupt on one of the port will cause both pints to active.
 
 <span id="a42e5f4aafc0e7378a74b54d95285fa05"></span>
 
-## <span class="permalink">[◆ ](#a42e5f4aafc0e7378a74b54d95285fa05)</span>pinMode()
+## <span class="permalink">[◆ ](#TOC)</span>pinMode()
 
 <div class="memitem">
 
@@ -467,7 +447,7 @@ and/or an inverted option can be specified.
 
 <span id="a3da348d5702bb69c3e79f8fc67331f58"></span>
 
-## <span class="permalink">[◆ ](#a3da348d5702bb69c3e79f8fc67331f58)</span>portMode()
+## <span class="permalink">[◆ ](#TOC)</span>portMode()
 
 <div class="memitem">
 
@@ -510,7 +490,7 @@ Controls the pins direction on a whole port at once.
 
 <span id="ad9b2aa218f2eaf8e6499433bb3d6434b"></span>
 
-## <span class="permalink">[◆ ](#ad9b2aa218f2eaf8e6499433bb3d6434b)</span>read()
+## <span class="permalink">[◆ ](#TOC)</span>read()
 
 <div class="memitem">
 
@@ -536,7 +516,7 @@ Reads pins state for both ports.
 
 <span id="a9defbd5c7ae971480f2a8b78b4f74586"></span>
 
-## <span class="permalink">[◆ ](#a9defbd5c7ae971480f2a8b78b4f74586)</span>readPort()
+## <span class="permalink">[◆ ](#TOC)</span>readPort()
 
 <div class="memitem">
 
@@ -571,7 +551,7 @@ Reads pins state for a whole port.
 
 <span id="a6df25b3bd2488aeacd972f5afc5bf2b5"></span>
 
-## <span class="permalink">[◆ ](#a6df25b3bd2488aeacd972f5afc5bf2b5)</span>readRegister() <span class="overload">\[1/2\]</span>
+## <span class="permalink">[◆ ](#TOC)</span>readRegister() <span class="overload">\[1/2\]</span>
 
 <div class="memitem">
 
@@ -600,7 +580,7 @@ Reads a single registers value.
 
 <span id="ab6a8df6d72dd496d857ebce4ec2fe541"></span>
 
-## <span class="permalink">[◆ ](#ab6a8df6d72dd496d857ebce4ec2fe541)</span>readRegister() <span class="overload">\[2/2\]</span>
+## <span class="permalink">[◆ ](#TOC)</span>readRegister() <span class="overload">\[2/2\]</span>
 
 <div class="memitem">
 
@@ -642,7 +622,7 @@ Reads the values from a register pair.
 
 <span id="a8f1b4232f8295f980f8326a5aa77b65b"></span>
 
-## <span class="permalink">[◆ ](#a8f1b4232f8295f980f8326a5aa77b65b)</span>write()
+## <span class="permalink">[◆ ](#TOC)</span>write()
 
 <div class="memitem">
 
@@ -676,7 +656,7 @@ Writes pins state to both ports.
 
 <span id="ac6a375edfb48825d717fc578673125a4"></span>
 
-## <span class="permalink">[◆ ](#ac6a375edfb48825d717fc578673125a4)</span>writePort()
+## <span class="permalink">[◆ ](#TOC)</span>writePort()
 
 <div class="memitem">
 
@@ -713,7 +693,7 @@ Writes pins state to a whole port.
 
 <span id="a8b4d40141dd9646f80f35f302283a354"></span>
 
-## <span class="permalink">[◆ ](#a8b4d40141dd9646f80f35f302283a354)</span>writeRegister()
+## <span class="permalink">[◆ ](#TOC)</span>writeRegister()
 
 <div class="memitem">
 
