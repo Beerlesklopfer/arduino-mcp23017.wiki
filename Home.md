@@ -48,9 +48,9 @@ MCP23017 16-Bit I/O Expander with Serial Interface
 
 [MCP23017](#100) (uint8\_t address, TwoWire \&bus=Wire)
 
-void [init](#200)()
+void [init](INIT)()
 
-void [begin](#300)(uint8\_t pullup\_a=0x00, uint8\_t pullup\_b=0x00)
+void [begin](#BEGIN)(uint8\_t pullup\_a=0x00, uint8\_t pullup\_b=0x00)
 
 void [portMode](#400)(MCP23017\_PORT port, uint8\_t modes, uint8\_t pullups=0xff, uint8\_t inverteds=0x00)
 
@@ -123,9 +123,7 @@ address.
 
 ## Member Function Documentation
 
-<span id="aa201e9a0354e951670e297bb08c1fd79"></span>
-
-## <span class="permalink">[◆ ](#aa201e9a0354e951670e297bb08c1fd79)</span>begin()
+## <span class="permalink">[◆ ](#BEGIN)</span>begin()
 
 <div class="memitem">
 
@@ -290,7 +288,7 @@ Writes a single pin state.
 <div class="memproto">
 
 |                                 |   |                |        |   |
-| ------------------------------- | - | -------------- | ------ |   |
+| ------------------------------- | - | -------------- | ------ | - |
 | void MCP23017::disableInterrupt | ( | MCP23017\_PORT | *port* | ) |
 
 </div>
@@ -579,9 +577,9 @@ Reads pins state for a whole port.
 
 <div class="memproto">
 
-|                                 |   |                    |       |   |  |
-| ------------------------------- | - | ------------------ | ----- | - |  |
-| uint8\_t MCP23017::readRegister | ( | MCP23017\_REGISTER | *reg* | ) |  |
+|                                 |   |                    |       |   |
+| ------------------------------- | - | ------------------ | ----- | - |
+| uint8\_t MCP23017::readRegister | ( | MCP23017\_REGISTER | *reg* | ) |
 
 </div>
 
@@ -650,9 +648,9 @@ Reads the values from a register pair.
 
 <div class="memproto">
 
-|                      |   |           |          |   |  |
-| -------------------- | - | --------- | -------- | - |  |
-| void MCP23017::write | ( | uint16\_t | *values* | ) |  |
+|                      |   |           |          |   |
+| -------------------- | - | --------- | -------- | - |
+| void MCP23017::write | ( | uint16\_t | *values* | ) |
 
 </div>
 
