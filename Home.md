@@ -70,7 +70,7 @@ MCP23017 16-Bit I/O Expander with Serial Interface
 
 ## Constructor & Destructor Documentation
 
-## <span class="permalink">[mcp23017](#TOC)</span>MCP23017()
+## <span class="permalink">[◆ ](#TOC)</span>MCP23017()
 
 <div class="memitem">
 
